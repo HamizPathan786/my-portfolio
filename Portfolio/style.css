@@ -1,0 +1,386 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&desplay=swap');
+
+{
+    margin: 0; /*2rem*/
+    padding: 0;/*50px*/
+    box-sizing: border-box;
+    font-family: 'Poppins',sans-serif;
+}
+
+body {
+    background-color: #081b29;
+    color: #ededed ;
+
+.header {
+    position: fixed;
+    top: 10px;
+    left: 0;
+    width: 90%;
+    padding: 50px 5%; 
+    background: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    z-index: 10;
+}
+}
+
+.logo {
+    position: relative;
+    font-size: 25px;
+    color: #ededed;
+    text-decoration: blueviolet;
+    font-weight: 600;
+}
+.logo::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    animation: showRight 1s ease forwards;
+    animation-delay: .4s;
+    background:#081b29;
+
+}
+.navbar a {
+    font-size: 18px;
+    color: #ededed;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 35px;
+    transition: .3s;
+}
+
+.navbar a:hover ,
+.navbar a.active{
+    color: #00abf0;
+
+
+}
+.home {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding:  2%;
+    position:fixed;
+    left: 200px;
+}
+.home-content {
+    background: transparent;
+    max-width: 500px;
+
+}
+.home-content h1 {
+    position: relative;
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+.home-content h1::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background: #081b29;
+    animation: showRight 1s ease forwards;
+    animation-delay: 1s;
+
+}
+.home-content h3 {
+    position: relative;
+    font-size: 32px;
+    font-weight: 700;
+    color: #00abf0;
+}
+
+.home-content h3::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background:#081b29; /* Match background color */
+    animation: showRight 1s ease forwards;
+    animation-delay: 1.2s;
+}
+
+/*.home-content h3{
+    position: relative;
+    font-size: 32px;
+    font-weight: 700;
+    color: #00abf0;
+}
+.home-content h3::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    animation: showRight 1s ease forwards;
+    animation-delay: 1.3s;
+}
+.home-content p {
+    position: relative;
+    font-size: 16px;
+    margin: 20px 0 40px;
+}
+.home-content p::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    animation: showRight 1s ease forwards;
+    animation-delay: 1.5s;
+}
+.home-content .btn-box {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    width: 345px;
+    height: 50px; 
+   
+}
+.home-content .btn-box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    animation: showRight 1s ease forwards;
+    animation-delay: 1.9s;
+    z-index: 2;
+}*/
+.home-content p {
+    position: relative;
+    font-size: 16px;
+    margin: 20px 0 40px;
+}
+
+.home-content p::before,
+.home-content .btn-box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background:#081b29; /* Change this to match your page background */
+    animation: showRight 1s ease forwards;
+    animation-delay: 1.6s;
+}
+
+.home-content .btn-box {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    width: 345px;
+    height: 50px; 
+}
+
+.home-content .btn-box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background:#081b29; /* Adjust based on your background color */
+    animation: showRight 1s ease forwards;
+    animation-delay: 1.9s;
+    z-index: 2;
+
+}
+.btn-box a {
+    position: relative;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 150px;
+    height: 100%;
+    background: #00abf0;
+    border: 2px solid #00abf0;
+    border-radius: 8px;
+    font-size: 19px;
+    color: #081b29;
+    text-decoration:none ;
+    font-weight: 600;
+    letter-spacing: 1px;
+    z-index: 1;
+    transition: .5s;
+}
+.btn-box a:hover {
+    color: #00abf0 ;
+}
+.btn-box a:nth-child(2) {
+    background: transparent;
+    color: #00abf0;
+}
+.btn-box a:nth-child(2):hover {
+    color: #081b29;
+}
+.btn-box a:nth-child(2)::before {
+    background: #00abf0;
+
+}
+.btn-box a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background:#081b29;
+    z-index: -1;
+    transition: .5s;
+    overflow: hidden;
+}
+.btn-box a:hover::before {
+    width: 100%;
+}
+
+
+.home-content h3::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    animation: showRight 1s ease forwards;
+    animation-delay: 2.5s;
+}
+
+.home-sci {
+    position: absolute;
+    bottom: 6rem;
+    display: flex;
+    gap: 20px; /* space between icons */
+    z-index: 2;
+    left: 2%;
+}
+
+/* Each icon animation */
+.home-sci a {
+    position: relative;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    background: transparent;
+    border: 2px solid #00abf0;
+    border-radius: 50%;
+    font-size: 24px;
+    color: #00abf0;
+    text-decoration: none;
+    overflow: hidden;
+    z-index: 1;
+    transition: .5s;
+    opacity: 0; /* initially hidden */
+    animation: fadeSlideIn 0.5s ease forwards;
+}
+
+/* Staggered animation delays */
+.home-sci a:nth-child(1) {
+    animation-delay: 2.5s;
+}
+.home-sci a:nth-child(2) {
+    animation-delay: 2.7s;
+}
+.home-sci a:nth-child(3) {
+    animation-delay: 2.9s;
+}
+
+.home-sci a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 100%;
+    background: #00abf0;
+    z-index: -1;
+    transition: .5s;
+}
+
+.home-sci a:hover {
+    color: #081b29;
+}
+
+.home-sci a:hover::before {
+    width: 100%;
+}
+
+
+
+.profile-container {
+    width: 300px; /* Increased size */
+    height: 300px; /* Increased size */
+    border-radius: 50%; /* Makes the container circular */
+    overflow: hidden; /* Ensures the image stays within the circle */
+    border: 3px solid #fff; /* Optional: border around the circle */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Optional: shadow effect */
+    position:absolute; /* Position it absolutely within the .home section */
+    right: 0%; /* Adjust the right position as needed */
+    left: 110%;
+    top: 50%; /* Center vertically */
+    bottom: 100%;
+    transform: translateY(-50%);/* Optional: shadow effect */
+    align-items: center;
+    background-size:cover ;
+    background: transparent;
+}
+.profile-pic {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;/* Ensures the image covers the entire circle */
+    flex: 0 0 auto; /* Do not grow or shrink, stay at its natural size */
+    margin-right: 20px;
+    background-size:cover
+    
+}
+
+.profile-picture img {
+    width: 300px; /* Set the width of the profile picture */
+    height: 300px; /* Set the height of the profile picture */
+    border-radius: 50%; /* Optional: Make the profile picture circular */
+    background: transparent; 
+}
+
+
+
+/* keyframes animation
+@keyframes showRight {
+    100%{
+        width: 0;
+
+    }
+}*/
+@keyframes showRight {
+    0% {
+        width: 100%;
+    }
+    100% {
+        width: 0%;
+    }
+}
+@keyframes fadeSlideIn {
+    0% {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
